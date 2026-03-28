@@ -1,0 +1,68 @@
+.user-list {
+  max-width: 28rem;
+  margin: 0 auto;
+  padding: 1.25rem;
+}
+
+.user-list__title {
+  margin: 0 0 1rem;
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+
+.user-list__toolbar {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  margin-bottom: 1rem;
+}
+
+.user-list__label {
+  font-size: 0.875rem;
+  color: #374151;
+}
+
+.user-list__input {
+  padding: 0.5rem 0.65rem;
+  font-size: 1rem;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  outline: none;
+}
+
+.user-list__input:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.2);
+}
+
+.user-list__items {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.user-list__item {
+  padding: 0.65rem 0.85rem;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.user-list__item:last-child {
+  border-bottom: none;
+}
+
+.user-list__item:nth-child(even) {
+  background: #f9fafb;
+}
+
+.user-list__empty {
+  margin: 0;
+  padding: 1rem;
+  color: #6b7280;
+  font-size: 0.9375rem;
+  text-align: center;
+  border: 1px dashed #d1d5db;
+  border-radius: 8px;
+}
