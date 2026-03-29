@@ -1,0 +1,58 @@
+.user-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  padding: 1rem 1.1rem;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  background: #fff;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
+  cursor: pointer;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.user-card:hover {
+  border-color: #c7d2fe;
+  box-shadow: 0 4px 12px rgba(37, 99, 235, 0.12);
+}
+
+.user-card:focus-visible {
+  outline: 2px solid #2563eb;
+  outline-offset: 2px;
+}
+
+.user-card__name {
+  margin: 0;
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: #111827;
+}
+
+.user-card__email {
+  margin: 0;
+  font-size: 0.9rem;
+  color: #4b5563;
+  word-break: break-all;
+}
+
+.user-card__action {
+  align-self: flex-start;
+  margin-top: 0.25rem;
+  padding: 0.45rem 0.85rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #fff;
+  background: #2563eb;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.user-card__action:hover {
+  background: #1d4ed8;
+}
+
+.user-card__action:focus-visible {
+  outline: 2px solid #2563eb;
+  outline-offset: 2px;
+}

@@ -1,0 +1,41 @@
+.home {
+  min-height: 100vh;
+  background: #f3f4f6;
+}
+
+.home .user-list {
+  max-width: 56rem;
+}
+
+.home__grid {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+}
+
+.home__grid-item {
+  margin: 0;
+}
+
+.home__status,
+.home__error {
+  margin: 0;
+  padding: 1rem;
+  text-align: center;
+  border-radius: 8px;
+  font-size: 0.9375rem;
+}
+
+.home__status {
+  color: #4b5563;
+  border: 1px dashed #d1d5db;
+}
+
+.home__error {
+  color: #b91c1c;
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+}

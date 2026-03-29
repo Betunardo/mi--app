@@ -1,18 +1,20 @@
-import UserList from './UserList';
-
-const SAMPLE_USERS = [
-  { id: 1, name: 'Ana García' },
-  { id: 2, name: 'Bruno López' },
-  { id: 3, name: 'Carla Méndez' },
-  { id: 4, name: 'Diego Ruiz' },
-];
+import { Link, Route, Routes } from 'react-router-dom';
+import Home from './pages/Home';
+import UserDetail from './pages/UserDetail';
+import './App.css';
 
 function App() {
   return (
-    <div>
-      <h1>Hello Seba</h1>
-      <p>Tech Interview OK - Prueba 1.1</p>
-      <UserList users={SAMPLE_USERS} />
+    <div className="app">
+      <header className="app__header">
+        <Link to="/" className="app__brand">
+          User directory
+        </Link>
+      </header>
+      <Routes>
+        <Route path="/" element={<Home />} />
+        <Route path="/users/:id" element={<UserDetail />} />
+      </Routes>
     </div>
   );
 }
